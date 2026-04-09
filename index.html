@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>7 Meses 💖</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+  font-family: Arial, sans-serif;
+  overflow:hidden;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:25px;
+  text-align:center;
+  max-width:360px;
+  box-shadow:0 15px 30px rgba(0,0,0,0.2);
+  animation:fadeIn 1.2s ease;
+}
+
+h1{
+  color:#ff4d6d;
+  font-size:26px;
+}
+
+p{
+  color:#444;
+  font-size:15px;
+  line-height:1.6;
+}
+
+.heart{
+  font-size:50px;
+  animation:beat 1s infinite;
+}
+
+@keyframes beat{
+  0%,100%{transform:scale(1);}
+  50%{transform:scale(1.25);}
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* corazones flotando */
+.heart-float{
+  position:absolute;
+  width:15px;
+  height:15px;
+  background:red;
+  transform:rotate(45deg);
+  animation:float 6s linear infinite;
+  opacity:0.5;
+}
+
+.heart-float:before,
+.heart-float:after{
+  content:"";
+  position:absolute;
+  width:15px;
+  height:15px;
+  background:red;
+  border-radius:50%;
+}
+
+.heart-float:before{top:-7px;left:0;}
+.heart-float:after{left:-7px;top:0;}
+
+@keyframes float{
+  from{transform:translateY(100vh) rotate(45deg);}
+  to{transform:translateY(-10vh) rotate(45deg);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- corazones -->
+<div class="heart-float" style="left:10%; animation-duration:6s;"></div>
+<div class="heart-float" style="left:25%; animation-duration:7s;"></div>
+<div class="heart-float" style="left:40%; animation-duration:5s;"></div>
+<div class="heart-float" style="left:60%; animation-duration:8s;"></div>
+<div class="heart-float" style="left:80%; animation-duration:6s;"></div>
+
+<div class="card">
+  <div class="heart">❤️</div>
+  <h1>Feliz 7 meses, amor</h1>
+  <p>
+    Hoy 9 de abril cumplimos 7 meses juntos.<br><br>
+    Aunque estoy trabajando, quiero que sepas que siempre estás en mi mente.<br><br>
+    Gracias por todo tu amor, por tu paciencia y por hacerme feliz.<br><br>
+    Te amo muchísimo ❤️
+  </p>
+</div>
+
+</body>
+</html>
